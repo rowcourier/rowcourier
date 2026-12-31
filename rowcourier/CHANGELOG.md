@@ -2,7 +2,7 @@
 
 Las versiones siguen el [versionado semántico](https://semver.org/lang/es/).
 
-## 1.0.0
+## 1.0.0 (30 de diciembre de 2026)
 
 Primera versión final. Las funciones no cambian desde la 1.0.0-rc.1.
 
